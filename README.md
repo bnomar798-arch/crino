@@ -24,7 +24,7 @@ crino is a free app for football teams to organize their matches: one link per m
 - Android (Chrome, PWA): menu -> "Install app"
 - iPhone (Safari): Share -> "Add to Home Screen"
 
-SHA-256 of the APK: `1AA7D00898CE5146FF7360563FE7EB5E5AD6BCF514DD8FFB4E145E1C6C653EB0`
+SHA-256 of the APK: `B02F19A3B11EC3C950CA7025D05E24B3202DCCC04C0AC57AE1D7788B3624002A`
 
 ## Privacy
 Your team data lives on https://crino.dpdns.org (Cloudflare Worker + D1). No ads in the native app, no selling data. Read the full policy at https://crino.dpdns.org/privacy.
@@ -49,4 +49,4 @@ Your team data lives on https://crino.dpdns.org (Cloudflare Worker + D1). No ads
 
 **طريقة التثبيت:** حمّل الملف من التليفون ← افتحه ← أندرويد غادي يطلب السماح بالتثبيت من هاد المصدر (عادي خارج Google Play) ← سمح ← ثبّت.
 
-SHA-256: `1AA7D00898CE5146FF7360563FE7EB5E5AD6BCF514DD8FFB4E145E1C6C653EB0`
+SHA-256: `B02F19A3B11EC3C950CA7025D05E24B3202DCCC04C0AC57AE1D7788B3624002A`
