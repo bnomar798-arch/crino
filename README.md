@@ -3,7 +3,7 @@
 ![crino](crino-promo.png)
 
 **Web app:** https://crino.dpdns.org
-**Android APK (v1.0.0, 4.9 MB):** [Download Crino-android-v1.0.0.apk](https://github.com/bnomar798-arch/crino/releases/download/v1.0.0/Crino-android-v1.0.0.apk)
+**Android APK (v1.0.2, 4.9 MB):** [Download Crino-android-v1.0.2.apk](https://github.com/bnomar798-arch/crino/releases/download/v1.0.2/Crino-android-v1.0.2.apk)
 
 crino is a free app for football teams to organize their matches: one link per match, players book their own spot, the waitlist fills itself, and monthly subscriptions are tracked in one place.
 
@@ -19,12 +19,12 @@ crino is a free app for football teams to organize their matches: one link per m
 ![crino - match day](crino-promo-rain.png)
 
 ## Install (free, no app store)
-- **Android APK (recommended):** [Crino-android-v1.0.0.apk](https://github.com/bnomar798-arch/crino/releases/download/v1.0.0/Crino-android-v1.0.0.apk) - signed release build, Android 8.0+, 4.9 MB. Also on the live site: https://crino.dpdns.org/crino-android-v1.0.0.apk
+- **Android APK (recommended):** [Crino-android-v1.0.2.apk](https://github.com/bnomar798-arch/crino/releases/download/v1.0.2/Crino-android-v1.0.2.apk) - signed release build, Android 8.0+, 4.9 MB. Also on the live site: https://crino.dpdns.org/crino-android-v1.0.2.apk
   To install: download on your phone, open the file, allow installs from this source when Android asks (normal outside Google Play), then tap Install.
 - Android (Chrome, PWA): menu -> "Install app"
 - iPhone (Safari): Share -> "Add to Home Screen"
 
-SHA-256 of the APK: `B715FA8290C13759B8AF37FD53BAC4A535E9B6F179F012DB96FA47266A400117`
+SHA-256 of the APK: `470A3C02848C0EAEA94AE6F826D5274A60FAF55A884346B54F3FAE5263F36FC2`
 
 ## Privacy
 Your team data lives on https://crino.dpdns.org (Cloudflare Worker + D1). No ads in the native app, no selling data. Read the full policy at https://crino.dpdns.org/privacy.
@@ -36,7 +36,7 @@ Your team data lives on https://crino.dpdns.org (Cloudflare Worker + D1). No ads
 ![crino](crino-promo.png)
 
 **التطبيق:** https://crino.dpdns.org
-**تحميل أندرويد (APK):** [Crino-android-v1.0.0.apk](https://github.com/bnomar798-arch/crino/releases/download/v1.0.0/Crino-android-v1.0.0.apk)
+**تحميل أندرويد (APK):** [Crino-android-v1.0.2.apk](https://github.com/bnomar798-arch/crino/releases/download/v1.0.2/Crino-android-v1.0.2.apk)
 
 تطبيق مجاني لتنظيم ماتشات فرق كرة القدم: رابط واحد لكل ماتش، اللاعبون يحجزون بلاصتهم، لائحة الانتظار تتحرك وحدها، والاشتراكات الشهرية تتبّع في مكان واحد.
 
@@ -49,4 +49,4 @@ Your team data lives on https://crino.dpdns.org (Cloudflare Worker + D1). No ads
 
 **طريقة التثبيت:** حمّل الملف من التليفون ← افتحه ← أندرويد غادي يطلب السماح بالتثبيت من هاد المصدر (عادي خارج Google Play) ← سمح ← ثبّت.
 
-SHA-256: `B715FA8290C13759B8AF37FD53BAC4A535E9B6F179F012DB96FA47266A400117`
+SHA-256: `470A3C02848C0EAEA94AE6F826D5274A60FAF55A884346B54F3FAE5263F36FC2`
